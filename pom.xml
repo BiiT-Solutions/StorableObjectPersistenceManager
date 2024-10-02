@@ -31,8 +31,8 @@
     </distributionManagement>
 
     <scm>
-        <connection>scm:git:git.biit-solutions.com:BiiT/StorableObjectPersistenceManager.git</connection>
-        <developerConnection>scm:git:git.biit-solutions.com:BiiT/StorableObjectPersistenceManager.git
+        <connection>scm:git:git.biit-solutions.com:Java/StorableObjectPersistenceManager.git</connection>
+        <developerConnection>scm:git:git.biit-solutions.com:Java/StorableObjectPersistenceManager.git
         </developerConnection>
         <tag>storableobject-persistence-manager-0.2.5</tag>
     </scm>
@@ -47,6 +47,10 @@
         <dependency>
             <groupId>com.biit</groupId>
             <artifactId>user-manager</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-annotations</artifactId>
         </dependency>
         <!-- Hibernate -->
         <dependency>
